@@ -1,0 +1,10 @@
+{
+  "name": "duo-local",
+  "interface": {"displayName": "双端协作 · 本机插件"},
+  "plugins": [{
+    "name": "duo-bridge",
+    "source": {"source":"local","path":"./plugins/duo-bridge"},
+    "policy": {"installation":"AVAILABLE","authentication":"ON_INSTALL"},
+    "category": "Productivity"
+  }]
+}

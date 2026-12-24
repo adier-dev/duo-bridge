@@ -1,0 +1,4 @@
+interface:
+  display_name: "双端协作"
+  short_description: "连接反重力和 Codex，读取所选对话、共享项目记忆并跟进协作任务"
+  default_prompt: "用 $duo-bridge 在当前聊天打开协作卡片。"

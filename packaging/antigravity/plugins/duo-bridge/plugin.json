@@ -1,0 +1,8 @@
+{
+  "name":"duo-bridge",
+  "displayName":"双端协作",
+  "version":"1.2.0",
+  "description":"说“接着 Codex 做”即可接手，也可以在聊天内点选对话、项目和记忆，直接问 Codex。",
+  "logo":"assets/logo.svg",
+  "suggestedPrompts":["接着 Codex 做","打开协作卡片","带入本项目记忆"]
+}

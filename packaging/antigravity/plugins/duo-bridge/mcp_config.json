@@ -1,0 +1,6 @@
+{
+  "mcpServers":{"duo":{
+    "command":"node",
+    "args":["${PLUGIN_ROOT}/dist/bridge.mjs","mcp","antigravity"]
+  }}
+}

@@ -1,0 +1,18 @@
+{
+  "$schema":"https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name":"duo-bridge",
+  "version":"1.2.0",
+  "description":"在 Codex 与 Antigravity 之间选取对话、应用项目目录、共享记忆并双向派发任务。",
+  "author":{"name":"Local tools"},
+  "extensions":{"com.openai":{"interface":{
+    "displayName":"双端协作",
+    "shortDescription":"一句话接手反重力，聊天内点选对话、项目和记忆",
+    "longDescription":"本机处理会话索引。在选择后读取对话、交接上下文、从目标目录发起或续聊任务。",
+    "developerName":"Local tools",
+    "category":"Productivity",
+    "capabilities":["Read","Write"],
+    "defaultPrompt":["接着反重力做","打开协作卡片","带入本项目记忆"],
+    "brandColor":"#127760",
+    "logo":"./assets/logo.svg"
+  }}}
+}
